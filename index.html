@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks Prediction</title>
+    <style>
+        body{
+            margin:0;
+            font-family:Arial;
+            background:#f4f4f4;
+        }
+
+        .box{
+            width:400px;
+            margin:100px auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 15px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+
+        input{
+            width:90%;
+            padding:12px;
+            margin:10px 0;
+            border:1px solid gray;
+            border-radius:6px;
+        }
+
+        button{
+            width:95%;
+            padding:12px;
+            background:#0077ff;
+            color:white;
+            border:none;
+            border-radius:6px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#005ad1;
+        }
+
+        h2{
+            color:green;
+            margin-top:20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Student Marks Prediction</h1>
+
+        <form action="/" method="POST">
+            <input type="number" name="hours" placeholder="Study Hours" required>
+            <input type="number" name="sleep" placeholder="Sleep Hours" required>
+            <input type="number" name="attendance" placeholder="Attendance %" required>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        <h2>Predicted Marks: {{ result }}</h2>
+    </div>
+</body>
+</html>
